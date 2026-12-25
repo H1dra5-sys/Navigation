@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My City</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_cinemas">Кинотеатры</string>
+    <string name="category_malls">Торговые центры</string>
+    <string name="back_button">Назад</string>
+</resources>
